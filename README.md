@@ -1,6 +1,6 @@
 # DHIS2 Routine Health Facility Data Quality Audit & Immunization Dropout Analysis (SQL & Python)
 
-[![Open In Colab](https://google.com)]([https://google.com](https://colab.research.google.com/github/contactrandyandy/dhis2-routine-immunization-sql-quality-audit/blob/main/DHIS2_Routine_Health_Facility_Data_Quality_Audit_%26_Immunization_Dropout_Analysis_(SQL_%26_Python).ipynb))
+[![Open In Colab](https://google.com)](https://colab.research.google.com/github/contactrandyandy/dhis2-routine-immunization-sql-quality-audit/blob/main/DHIS2_Routine_Health_Facility_Data_Quality_Audit_%26_Immunization_Dropout_Analysis_(SQL_%26_Python).ipynb
 
 ## 1. Project Overview
 This repository demonstrates an end-to-end **Health Informatics** and **Monitoring & Evaluation (M&E)** workflow built with **SQL (`SQLite`)** and **Python**. Modeled on the **DHIS2 aggregate data structure** and the **WHO Data Quality Review (DQR) framework**, the pipeline audits routine facility reporting completeness, isolates internal consistency anomalies, and computes Expanded Programme on Immunization (EPI) dropout rates across Primary Health Centres (PHCs).
